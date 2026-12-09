@@ -1,0 +1,12 @@
+{
+  "name": "treasure-hunters-realtime",
+  "version": "1.8.0",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
